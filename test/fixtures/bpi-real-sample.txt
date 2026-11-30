@@ -1,0 +1,10 @@
+You have an incoming interbank funds transfer sent via Instapay with the following details.
+
+Interbank Funds Transfer Transaction Details
+Reference Number	20261125UBPHPHMMXXXB358313940095821
+Transaction Date and Time	Wednesday, Nov 25 2026; 06:05:03 AM(GMT + 8)
+Transfer From	XXXXXXXX6790
+Transfer To	XXXXXX9004
+Bank Name	Union Bank of the Philippines
+Transfer Amount	PHP 1,000.00
+Transfer Service	INSTAPAY

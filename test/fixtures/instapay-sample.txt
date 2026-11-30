@@ -1,0 +1,8 @@
+Interbank Funds Transfer Transaction Details
+Reference Number	20261019GXCHPHM2XXXB000000001738406
+Transaction Date and Time	Monday, Oct 19 2026; 06:35:30 AM(GMT + 8)
+Transfer From	XXXXXXXXXXXXX4153
+Transfer To	XXXXXXXXXX0026
+Bank Name	G-Xchange, Inc.
+Transfer Amount	PHP 2,200.00
+Transfer Service	INSTAPAY              ( user@example.com )

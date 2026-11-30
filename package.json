@@ -1,0 +1,20 @@
+{
+  "name": "waymo-bpi-listener",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node bpiListener.js",
+    "test": "node --test test/*.test.js",
+    "simulate": "node simulate.js",
+    "test:sql": "bash test/sql/run-local-pg.sh",
+    "webhook": "node webhook.js"
+  },
+  "dependencies": {
+    "imapflow": "^1.0.164",
+    "mailparser": "^3.7.1"
+  }
+}
