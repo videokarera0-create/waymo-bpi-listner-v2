@@ -30,7 +30,8 @@ export async function handleWebhook({ method, headers, rawBody }, { cfg, db, sec
   const r = await processEmail(mail, { cfg, db, log });
   log(`webhook ${mail.messageId} from=${mail.fromAddress} -> ${r.status}`);
   // ack=false => Apps Script leaves the mail unlabeled so the next run retries (RPC is idempotent)
-  return { code: r.ack ? 200 : 503, body: { status: r.status, ack: r.ack, reference: r.parsed?.referenceNumber ?? null } };
+  const detail = typeof r.detail === 'string' ? r.detail : (r.detail?.reason ?? null); // why it was not credited (safe: caller is authenticated)
+  return { code: r.ack ? 200 : 503, body: { status: r.status, ack: r.ack, reference: r.parsed?.referenceNumber ?? null, detail } };
 }
 
 async function main() {
